@@ -65,7 +65,7 @@ National-Model-Academy/
 ├── js/
 │
 └── README.md
-
+```
 ## 🚀 How to Run Locally
 
 1. Clone this repository:
