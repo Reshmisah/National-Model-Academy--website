@@ -45,6 +45,7 @@ The website brings essential school information together through a clean design,
 
 ## 📂 Project Structure
 
+```text
 National-Model-Academy/
 │
 ├── index.html
@@ -55,8 +56,10 @@ National-Model-Academy/
 ├── gallery.html
 ├── contact.html
 │
-├── assets/
-│   └── img/
+├── images/
+│   ├── logo.jpg
+│   ├── school.jpeg
+│   └── std.jpeg
 │
 ├── css/
 ├── js/
