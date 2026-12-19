@@ -45,16 +45,25 @@ The website brings essential school information together through a clean design,
 
 ## 📂 Project Structure
 
-```text
+## 📂 Project Structure
+
 National-Model-Academy/
 │
 ├── index.html
 ├── about.html
-├── images/
+├── academics.html
+├── teachers.html
+├── admissions.html
+├── gallery.html
+├── contact.html
+│
+├── assets/
+│   └── img/
+│
 ├── css/
 ├── js/
+│
 └── README.md
-```
 
 ## 🚀 How to Run Locally
 
@@ -63,7 +72,6 @@ National-Model-Academy/
    ```bash
    git clone YOUR_REPOSITORY_URL
    ```
-
 2. Open the project folder.
 3. Open `index.html` in your browser.
 
