@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academics | National Model Academy</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+        <!-- Scroll Reveal Animation -->
+    <style>
+        .reveal {
+            opacity: 0;
+            transform: translateY(35px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+  <!-- Top Information Bar -->
+  <div class=" text-white py-2" style="background-color: #123d32;">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="small">
+        <i class="bi bi-telephone-fill me-2"></i> +977-984-5058323
+        <span class="mx-2">|</span>
+        <i class="bi bi-envelope-fill me-2"></i> info@nationalmodel.edu.np
+      </div>
+      <div class="d-flex gap-3">
+        <a href="https://www.facebook.com/Nationalmodelsch00l/" class="text-white"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-whatsapp"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- School Branding -->
+  <div class="container py-3">
+    <div
+      class="d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3 text-center text-sm-start">
+      <div class="d-flex align-items-center gap-3">
+        <img src="assets/img/logo1.jpeg" alt="School Logo" width="75" height="75" class="rounded-circle border p-1">
+
+        <div>
+          <h3 class="text-success fw-bold mb-1">National Model Academy</h3>
+          <p class="text-secondary mb-0">Quality Education • Bright Future</p>
+        </div>
+      </div>
+
+      <a href="admissions.html" class="btn btn-warning fw-bold px-4 py-2 rounded-pill">
+        <i class="bi bi-mortarboard-fill me-2"></i>Apply for Admission
+      </a>
+    </div>
+  </div>
+
+  <!-- Responsive Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+    <div class="container">
+
+      <a class="navbar-brand fw-bold d-lg-none" href="index.html">
+        <i class="bi bi-book-half me-2"></i>NMA
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#schoolNavbar"
+        aria-controls="schoolNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="schoolNavbar">
+        <ul class="navbar-nav mx-auto gap-lg-2 py-2 py-lg-0">
+
+          <li class="nav-item">
+            <a class="nav-link px-3" href="index.html">
+              <i class="bi bi-house-door me-1"></i>Home
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link px-3" href="About.html">
+              <i class="bi bi-building me-1"></i>About Us
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link px-3" href="academics.html">
+              <i class="bi bi-book me-1"></i>Academics
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link px-3" href="teachers.html">
+              <i class="bi bi-people me-1"></i>Our Teachers
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active px-3" aria-current="page" href="gallery.html">
+              <i class="bi bi-images me-1"></i>Gallery
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link px-3" href="admissions.html">
+              <i class="bi bi-mortarboard me-1"></i>Admissions
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link px-3" href="contact.html">
+              <i class="bi bi-telephone me-1"></i>Contact
+            </a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="text-white py-5" style="background: linear-gradient(120deg, #123d32, #28765c);">
+    <div class="container text-center py-4 reveal">
+
+      <span class="badge bg-warning text-dark rounded-pill px-3 py-2 mb-3">
+        <i class="bi bi-images me-2"></i>
+        OUR MEMORIES
+      </span>
+
+      <h1 class="display-4 fw-bold">Photos Gallery</h1>
+
+      <p class="lead mx-auto" style="max-width: 700px;">
+        A glimpse of learning, creativity, achievements and joyful moments.
+      </p>
+
+
+    </div>
+  </header>
+
+
+  <section class="py-5 bg-light" id="gallery">
+    <div class="container ">
+      <!-- Gallery Categories -->
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-4 reveal">
+        <a href="#annual-day" class="btn btn-success rounded-pill px-4">
+          All Photos
+        </a>
+        <a href="#annual-day" class="btn btn-outline-success rounded-pill px-4">
+          Annual Day
+        </a>
+        <a href="#sports" class="btn btn-outline-success rounded-pill px-4">
+          Sports
+        </a>
+        <a href="#educational-tour" class="btn btn-outline-success rounded-pill px-4">
+          Educational Tour
+        </a>
+        <a href="#classroom" class="btn btn-outline-success rounded-pill px-4">
+          Classroom
+        </a>
+        <a href="#achievements" class="btn btn-outline-success rounded-pill px-4">
+          Achievements
+        </a>
+      </div>
+
+      <!-- Annual Day -->
+      <div id="annual-day" class="mb-5">
+        <h4 class="fw-bold mb-3">
+          <i class="bi bi-stars text-success me-2"></i>Annual Day
+        </h4>
+
+        <div class="row g-4">
+
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/annual day.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Students performing on annual day">
+              <div class="card-body">
+                <h6 class="fw-bold">Annual Day Celebration</h6>
+                <p class="text-secondary small mb-0">
+                  Celebrating talent, teamwork and creativity.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/celebration.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Students participating in a school function">
+              <div class="card-body">
+                <h6 class="fw-bold">Cultural Performances</h6>
+                <p class="text-secondary small mb-0">
+                  Students showcasing their wonderful talents.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/school.jpeg" style="height: 240px; object-fit: cover;" class="card-img-top img-fluid"
+                alt="School annual day group photograph">
+              <div class="card-body">
+                <h6 class="fw-bold">Memorable Moments</h6>
+                <p class="text-secondary small mb-0">
+                  Special memories shared by our school community.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Sports -->
+      <div id="sports" class="mb-5">
+        <h4 class="fw-bold mb-3">
+          <i class="bi bi-trophy text-warning me-2"></i>Sports Activities
+        </h4>
+
+        <div class="row g-4">
+
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/football 2.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Students playing football">
+              <div class="card-body">
+                <h6 class="fw-bold">Football Tournament</h6>
+                <p class="text-secondary small mb-0">
+                  Building teamwork and sportsmanship.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/football tourment.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Students participating in sports">
+              <div class="card-body">
+                <h6 class="fw-bold">Sports Competition</h6>
+                <p class="text-secondary small mb-0">
+                  Encouraging fitness and confidence.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/football.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Students celebrating a sports event">
+              <div class="card-body">
+                <h6 class="fw-bold">Team Spirit</h6>
+                <p class="text-secondary small mb-0">
+                  Learning to play, cooperate and succeed together.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Educational Tour -->
+      <div id="educational-tour" class="mb-5">
+        <h4 class="fw-bold mb-3">
+          <i class="bi bi-bus-front text-success me-2"></i>Educational Tour
+        </h4>
+
+        <div class="row g-4">
+
+          <div class="col-12 col-sm-6 col-lg-4  reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/education 3.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Students on an educational tour">
+              <div class="card-body">
+                <h6 class="fw-bold">Learning Beyond Classrooms</h6>
+                <p class="text-secondary small mb-0">
+                  Discovering new places and ideas.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/education 6.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Students exploring during a school trip">
+              <div class="card-body">
+                <h6 class="fw-bold">Exploration and Discovery</h6>
+                <p class="text-secondary small mb-0">
+                  Learning through real-world experiences.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4    reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/education 4.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Students together on a school trip">
+              <div class="card-body">
+                <h6 class="fw-bold">Together We Explore</h6>
+                <p class="text-secondary small mb-0">
+                  Making unforgettable school memories.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Classroom -->
+      <div id="classroom" class="mb-5">
+        <h4 class="fw-bold mb-3">
+          <i class="bi bi-easel2 text-info me-2"></i>Classroom Activities
+        </h4>
+
+        <div class="row g-4">
+
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/celebration 2.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Students learning in a classroom">
+              <div class="card-body">
+                <h6 class="fw-bold">Creative Learning</h6>
+                <p class="text-secondary small mb-0">
+                  Inspiring curiosity and imagination.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/class day.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Students decorating their classroom">
+              <div class="card-body">
+                <h6 class="fw-bold">Class Decoration</h6>
+                <p class="text-secondary small mb-0">
+                  Making our classroom colourful and welcoming.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/student 1.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Students working together on an activity">
+              <div class="card-body">
+                <h6 class="fw-bold">Group Activities</h6>
+                <p class="text-secondary small mb-0">
+                  Sharing ideas and learning together.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Achievements -->
+      <div id="achievements" class="mb-4">
+        <h4 class="fw-bold mb-3">
+          <i class="bi bi-award text-danger me-2"></i>Student Achievements
+        </h4>
+
+        <div class="row g-4">
+
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/achievements.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Students receiving school awards">
+              <div class="card-body">
+                <h6 class="fw-bold">Academic Excellence</h6>
+                <p class="text-secondary small mb-0">
+                  Celebrating dedication and hard work.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/football 7.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="Student receiving a certificate">
+              <div class="card-body">
+                <h6 class="fw-bold">Awards and Certificates</h6>
+                <p class="text-secondary small mb-0">
+                  Recognizing our students' achievements.
+                </p>
+              </div>
+            </div>
+          </div>
+ 
+          <div class="col-12 col-sm-6 col-lg-4 reveal">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+              <img src="assets/img/achievement 1.jpeg" style="height: 240px; object-fit: cover;"
+                class="card-img-top img-fluid" alt="School students celebrating their success">
+              <div class="card-body">
+                <h6 class="fw-bold">Proud Moments</h6>
+                <p class="text-secondary small mb-0">
+                  Every achievement deserves to be celebrated.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+
+      <div class="row g-4">
+
+        <div class="col-12 col-sm-6 col-lg-4  reveal">
+          <img src="assets/img/logo1.jpeg" alt="School Logo" width="75" height="75" class="rounded-circle border p-1">
+          <h5>National Model Academy</h5>
+          <p>
+            Inspiring students through quality
+            education, creativity, and discipline.
+          </p>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4  reveal">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-white text-decoration-none">🏠Home</a></li>
+            <li><a href="about.html" class="text-white text-decoration-none">🏫About Us</a></li>
+            <li><a href="Academics.html" class="text-white text-decoration-none">📚Academics</a></li>
+            <li><a href="Teachers.html" class="text-white text-decoration-none">
+                👩‍🏫 Teachers</a>
+            </li>
+            <li><a href="Admissions.html" class="text-white text-decoration-none">📝 Admissions</a></li>
+            <li><a href="gallery.html" class="text-white text-decoration-none"> 🖼️Gallery</a></li>
+            <li><a href="contact.html" class="text-white text-decoration-none">📞Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4  reveal">
+          <h5>Contact Us</h5>
+          <p>📍 Address: kalaiya Birgunj road, gandak chowk</p>
+          <p>📞 Phone: 984-5058323</p>
+          <p>✉️ Email: nationalmodelacademy@gmail.com</p>
+        </div>
+
+      </div>
+
+      <hr class="border-light">
+
+      <div class="text-center">
+        <p class="mb-0">
+          &copy; 2026 National Model Academy.
+          All Rights Reserved.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+<!-- Bootstrap JavaScript: required for the mobile menu -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Scroll Reveal Script -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const revealElements = document.querySelectorAll(".reveal");
+
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12
+            });
+
+            revealElements.forEach((element) => {
+                revealObserver.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>
